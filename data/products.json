@@ -1,0 +1,98 @@
+[
+  {
+    "id": "p1",
+    "title": "Quantum X Pro ANC Headphones",
+    "price": 299.99,
+    "category": "audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "description": "Experience unparalleled sound with our next-generation active noise cancellation. The Quantum X Pro delivers studio-quality audio with 40 hours of battery life and supreme comfort for all-day listening.",
+    "featured": true,
+    "rating": 4.8,
+    "reviews": 324,
+    "features": ["Adaptive Active Noise Cancellation", "40-hour battery life", "High-Resolution Audio certified", "Multipoint Bluetooth connection"]
+  },
+  {
+    "id": "p2",
+    "title": "Nova Smart Watch Series 5",
+    "price": 199.50,
+    "category": "wearables",
+    "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&q=80",
+    "description": "Your ultimate health and fitness companion. The Nova Series 5 tracks everything from heart rate and blood oxygen to your sleep cycles, all displayed on a brilliant always-on OLED screen.",
+    "featured": true,
+    "rating": 4.6,
+    "reviews": 856,
+    "features": ["Always-On OLED display", "ECG and Blood Oxygen monitoring", "7-day battery life", "5ATM water resistance"]
+  },
+  {
+    "id": "p3",
+    "title": "AeroBlade Ultra-Slim Laptop",
+    "price": 1299.00,
+    "category": "laptops",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=80",
+    "description": "Power meets portability. The AeroBlade features a stunning 14-inch 4K display, an 8-core processor, and all-day battery packed into a chassis that's under half an inch thick.",
+    "featured": true,
+    "rating": 4.9,
+    "reviews": 112,
+    "features": ["14-inch 4K Mini-LED Display", "8-Core ARM Processor", "16GB LPDDR5 RAM", "1TB NVMe SSD", "Weighs only 2.4 lbs"]
+  },
+  {
+    "id": "p4",
+    "title": "Echo True Wireless Earbuds",
+    "price": 149.99,
+    "category": "audio",
+    "image": "https://images.unsplash.com/photo-1590658268682-6bef8417c82a?w=800&q=80",
+    "description": "Crystal clear sound in a compact design. Echo earbuds offer immersive sound, water resistance, and a compact charging case that easily fits in your pocket.",
+    "featured": false,
+    "rating": 4.5,
+    "reviews": 432,
+    "features": ["Immersive spatial audio", "IPX4 water and sweat resistant", "24 hours total battery with case"]
+  },
+  {
+    "id": "p5",
+    "title": "Lumina Mechanical Keyboard",
+    "price": 129.00,
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800&q=80",
+    "description": "Elevate your typing experience. The Lumina mechanical keyboard features custom tactile switches, per-key RGB lighting, and an aerospace-grade aluminum frame.",
+    "featured": false,
+    "rating": 4.7,
+    "reviews": 198,
+    "features": ["Tactile mechanical switches", "Per-key programmable RGB", "Aluminum construction", "Detachable USB-C cable"]
+  },
+  {
+    "id": "p6",
+    "title": "Zenith 4K Pro Monitor",
+    "price": 599.99,
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80",
+    "description": "See every detail. The Zenith Pro monitor offers a 27-inch 4K IPS panel with exceptional color accuracy, perfect for creative professionals and demanding users.",
+    "featured": true,
+    "rating": 4.8,
+    "reviews": 65,
+    "features": ["27-inch 4K IPS Panel", "99% DCI-P3 color gamut", "USB-C power delivery (90W)", "Ergonomic adjustable stand"]
+  },
+  {
+    "id": "p7",
+    "title": "Pulse Fitness Tracker",
+    "price": 79.99,
+    "category": "wearables",
+    "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&q=80",
+    "description": "Minimalist design, maximum tracking. The Pulse seamlessly monitors your steps, heart rate, and sleep without weighing you down.",
+    "featured": false,
+    "rating": 4.3,
+    "reviews": 210,
+    "features": ["Slim minimalist profile", "Continuous heart rate tracking", "14-day battery life"]
+  },
+  {
+    "id": "p8",
+    "title": "Nexus Wireless Charger Duo",
+    "price": 59.00,
+    "category": "accessories",
+    "image": "https://images.unsplash.com/photo-1583394838236-fa2e51fc43bd?w=800&q=80",
+    "description": "Power up two devices simultaneously. The Nexus Duo provides fast 15W wireless charging for your phone and earbuds on an elegant fabric surface.",
+    "featured": false,
+    "rating": 4.4,
+    "reviews": 89,
+    "features": ["Dual 15W charging coils", "Premium fabric finish", "Non-slip base", "Includes 30W adapter"]
+  }
+]
