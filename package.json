@@ -1,0 +1,14 @@
+{
+  "name": "lumiere-ecommerce",
+  "version": "1.0.0",
+  "description": "Lumière - Premium Tech Gadgets E-commerce Catalog",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "lint": "npx eslint js/"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}
